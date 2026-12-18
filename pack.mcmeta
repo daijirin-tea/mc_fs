@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Compact file system for Minecraft datapack",
+    "min_format": 129,
+    "max_format": 129
+  }
+}
