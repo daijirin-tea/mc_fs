@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "Compact file system for Minecraft datapack",
+    "description": "mc_fs mc26.4.1-v0.1.0 仮想ファイルシステム",
     "min_format": 129,
     "max_format": 129
   }
