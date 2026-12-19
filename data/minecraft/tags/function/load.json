@@ -1,5 +1,6 @@
 {
     "values": [
+        "nbt_util:load",
         "mc_fs:load"
     ]
 }

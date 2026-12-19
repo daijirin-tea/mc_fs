@@ -1,5 +1,6 @@
 {
     "values": [
+        "nbt_util:tick",
         "mc_fs:tick"
     ]
 }
